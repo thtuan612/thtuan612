@@ -1,0 +1,77 @@
+{
+  "username": "thtuan612",
+  "name": "ThTuan",
+  "role": "Android developer & Vietnamese localization contributor",
+  "tagline": "Builds custom font patchers and localization tools",
+  "location": "Vietnam",
+  "photo": "profile/photo.jpg",
+  "photoCrop": { "x": 0.5, "y": 0.42, "size": 0.8 },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    { "message": "build: set up animated SVG profile README cards", "date": "Dec 21, 2026" },
+    { "message": "feat: contribute Vietnamese translation patch for antigem v2.0.9", "date": "Dec 17, 2026" },
+    { "message": "release: ship WWM Font Patch v1.1.9 with Root/Shizuku opt-in", "date": "Nov 2026" },
+    { "message": "chore: started on GitHub in 2024", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Android", "icon": "android" },
+    { "name": "Gradle", "icon": "gradle" },
+    { "name": "Shizuku", "icon": "shizuku" },
+    { "name": "JSON", "icon": "json" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "SVG", "icon": "svg" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Markdown", "icon": "markdown" }
+  ],
+  "projects": [
+    {
+      "name": "WWM-Font-Patch-Release",
+      "url": "https://github.com/thtuan612/WWM-Font-Patch-Release",
+      "description": "Custom font patcher for Where Winds Meet (Global, FunTap VN, CN) on Android with Root/Shizuku opt-in.",
+      "language": "Java",
+      "tags": ["Android", "Shizuku", "Localization"]
+    },
+    {
+      "name": "GC-Tune-Vietnames",
+      "url": "https://github.com/thtuan612/GC-Tune-Vietnames",
+      "description": "Vietnamese localization fork of GC Tune (Bebrazui/GC-Tune).",
+      "language": "Java",
+      "tags": ["Android", "Localization", "Fork"]
+    },
+    {
+      "name": "antigem_languages (vi contribution)",
+      "url": "https://github.com/antigem/antigem_languages",
+      "description": "Vietnamese translation and patch updates (vi / 2.0.9) for AntiGem AI.",
+      "language": "JSON",
+      "tags": ["Translation", "Vietnamese", "Open Source"]
+    },
+    {
+      "name": "profile",
+      "url": "https://github.com/thtuan612/profile",
+      "description": "Animated SVG GitHub profile README cards powered by GitHub Actions.",
+      "language": "JavaScript",
+      "tags": ["GitHub Profile", "SVG", "Node.js"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/thtuan612" },
+    { "label": "Website", "icon": "globe", "url": "https://wwm-font.pages.dev" },
+    { "label": "Instagram", "icon": "instagram", "url": "[YOUR INSTAGRAM URL]" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "[YOUR LINKEDIN URL]" },
+    { "label": "Email", "icon": "mail", "url": "[YOUR EMAIL]" }
+  ]
+}
